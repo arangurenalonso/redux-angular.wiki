@@ -1,8 +1,9 @@
 # Librerias
-## Typescript
+## Utilizar Typescript en el proyecto
 * npm install ts-node --save-dev
 * npm install typescript --save-dev
-> Ejectuar un archivo TS
-</br>
 
-`./node_modules/.bin/ts-node <nombre_archivo_TS>`
+Ejectuar un archivo TS
+```
+./node_modules/.bin/ts-node <nombre_archivo_TS>
+```
