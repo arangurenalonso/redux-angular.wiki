@@ -9,4 +9,7 @@ Ejectuar un archivo TS
 ```
 
 ## Instalar Redux para Vanilla.JS
-* npm install redux
+* npm install redux --save
+
+## Instalar Bootstrap
+* npm install bootstrap --save
