@@ -7,3 +7,6 @@ Ejectuar un archivo TS
 ```
 ./node_modules/.bin/ts-node <nombre_archivo_TS>
 ```
+
+## Instalar Redux para Vanilla.JS
+* npm install redux
