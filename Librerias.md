@@ -13,3 +13,10 @@ Ejectuar un archivo TS
 
 ## Instalar Bootstrap
 * npm install bootstrap --save
+En el angular.js implementar bootstrap
+```
+"styles": [
+              "src/styles.scss",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
+          ],
+```
