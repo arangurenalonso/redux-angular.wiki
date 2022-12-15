@@ -21,3 +21,8 @@ En el angular.js implementar bootstrap
               "node_modules/bootstrap/dist/css/bootstrap.min.css"
           ],
 ```
+
+##Instalar NGRX (https://ngrx.io/)
+* ng version -> Saber que version de angular tengo
+* npm install @ngrx/store --save
+
