@@ -26,3 +26,7 @@ En el angular.js implementar bootstrap
 * ng version -> Saber que version de angular tengo
 * npm i @ngrx/store@13.2.0
 
+## Installar store dev tools
+* ng add @ngrx/store-devtools@13.2.0
+
+
